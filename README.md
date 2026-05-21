@@ -175,24 +175,24 @@ The FastAPI backend operates on `http://localhost:8000`. Key endpoints include:
 
 ```text
 RepoMind/
-├── run.py                 # Cross-platform one-click launcher
-├── start-repomind.bat     # Windows batch launcher
-├── backend/
-│   ├── main.py            # FastAPI entry point
-│   ├── models.py          # SQLAlchemy database schema
-│   ├── schemas.py         # Pydantic validation schemas
-│   ├── database.py        # SQLite engine configuration
-│   ├── routers/           # API route controllers
-│   ├── services/          # Business logic & Ollama client
-│   ├── storage/           # Extracted project files (Local only)
-│   └── repo_mind.db       # SQLite database
-└── frontend/
-    ├── src/
-    │   ├── app/           # Next.js App Router pages
-    │   ├── components/    # Reusable UI & Layout components
-    │   └── lib/           # API fetch wrappers (api.ts)
-    ├── tailwind.config.ts # Styling configuration
-    └── package.json       # Node dependencies
+|-- run.py                 # Cross-platform one-click launcher
+|-- start-repomind.bat     # Windows batch launcher
+|-- backend/
+|   |-- main.py            # FastAPI entry point
+|   |-- models.py          # SQLAlchemy database schema
+|   |-- schemas.py         # Pydantic validation schemas
+|   |-- database.py        # SQLite engine configuration
+|   |-- routers/           # API route controllers
+|   |-- services/          # Business logic & Ollama client
+|   |-- storage/           # Extracted project files (Local only)
+|   -- repo_mind.db       # SQLite database
+-- frontend/
+    |-- src/
+    |   |-- app/           # Next.js App Router pages
+    |   |-- components/    # Reusable UI & Layout components
+    |   -- lib/           # API fetch wrappers (api.ts)
+    |-- tailwind.config.ts # Styling configuration
+    -- package.json       # Node dependencies
 ```
 
 ---
