@@ -80,8 +80,8 @@
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/yourusername/repomind.git
-   cd repomind
+   git clone https://github.com/Jaya-SuryaM/RepoMind.git
+   cd RepoMind
    ```
 
 2. **Backend Setup**
