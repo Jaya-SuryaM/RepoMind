@@ -174,7 +174,7 @@ The FastAPI backend operates on `http://localhost:8000`. Key endpoints include:
 ## 📂 Folder Structure
 
 ```text
-repomind/
+RepoMind/
 ├── run.py                 # Cross-platform one-click launcher
 ├── start-repomind.bat     # Windows batch launcher
 ├── backend/
